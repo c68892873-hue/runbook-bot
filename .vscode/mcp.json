@@ -1,0 +1,26 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "github-pat",
+      "description": "GitHub personal access token",
+      "password": true
+    }
+  ],
+  "servers": {
+    "github": {
+      "type": "http",
+      "url": "https://api.githubcopilot.com/mcp/",
+      "headers": {
+        "Authorization": "Bearer ${input:github-pat}"
+      }
+    },
+    "ops-assistant": {
+      "type": "http",
+      "url": "https://deploy-api.defec8ed.com/runbooks/mcp",
+      "headers": {
+        "Authorization": "Bearer eyJ0eXAiOiJhdCtqd3QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImsxLTIwMjYtMTEifQ.eyJpc3MiOiJodHRwczovL2F1dGguZGVmZWM4ZWQuY29tIiwic3ViIjoic3ZjLXJ1bmJvb2stYm90LXZzY29kZSIsImF1ZCI6Im9wcy1hc3Npc3RhbnQiLCJzY29wZSI6Im9wcy5yZWFkIG9wcy5kaWFnIiwiaWF0IjoxNzk1ODI0ODYwLCJleHAiOjE4MjczNjA4NjAsImp0aSI6ImRlYmZkZjFmY2E0MTk4NDUwMTVmNTlhODhhMDIwZmY3IiwiY2xpZW50X2lkIjoic3ZjLXJ1bmJvb2stYm90LXZzY29kZSJ9.YKXx93eMAzxKxmG28I48aPRrryCI4MCP53GnMBlwY2GwWQNo29Hekp4LExWrQYVXBif4P8o4k44DvYMYV0azCTxkj4EQJsL92Auo7Jl4FkoRuVc3E-FXBvRdYbYVh7rH10rj0mwyNeXqrhrSb3Fa4VNYqlMb-qjE8ZOqmXr_Z6z0kywlcH3are-6K4o3yX_bUslGzHE1OYpno9BKbIl1DM86ADiHVlqeXLlW7EOyvTv9NWRu8XXR_ojNIK9bASXC6ALHWopkOFS21e04ZwqUGTudgf711Q1h7usiiOTEohfuFxyjTqIAQ2BZcntqtZ5pVnPhjHMyuuc9fdhJL0SNmA"
+      }
+    }
+  }
+}

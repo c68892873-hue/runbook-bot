@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "ops-assistant": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://deploy-api.defec8ed.com/runbooks/mcp",
+        "--header",
+        "Authorization:${AUTH_HEADER}"
+      ],
+      "env": {
+        "AUTH_HEADER": "Bearer eyJ0eXAiOiJhdCtqd3QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImsxLTIwMjYtMTEifQ.eyJpc3MiOiJodHRwczovL2F1dGguZGVmZWM4ZWQuY29tIiwic3ViIjoic3ZjLXJ1bmJvb2stYm90LWNsYXVkZS1kZXNrdG9wIiwiYXVkIjoib3BzLWFzc2lzdGFudCIsInNjb3BlIjoib3BzLnJlYWQgb3BzLmRpYWciLCJpYXQiOjE3OTU4MjQ4NjAsImV4cCI6MTgyNzM2MDg2MCwianRpIjoiZDVlMGI4MzNhNTZhMjAwNjE1MWM0N2UyOWEzMWRjNjgiLCJjbGllbnRfaWQiOiJzdmMtcnVuYm9vay1ib3QtY2xhdWRlLWRlc2t0b3AifQ.mU_d3PFUUPfcjWtc7ZY2FbScoXRX1y2q0AeHMmrtGDpyrlwBZsK1VsC6LKxvix-wqmZbttxE-0Vu-e86Enm6yqAis7KfLqomSEEEHGk38xrWGb8a9jXkq1r6Ymz3g5BF8E7Mab5YFcPUNRwowtzqZ3yfExVvx-XI7v8cbbvyX9YGuaX0qgLNlpPJNTyRSC64DVFpFDBKg6aoMojijBcbKINNlq-C1leO6ZY8RxmZPmypMMWn-1KrXfaGAo0KQrFejo3mQqRE0RnCDuUSl2EbV-qPUZmj7RI5fVdjDCBlKlyjewjx-LfF8yyF79Li2c8-Nm3ZXwuuKEg7dtYStW0V9A"
+      }
+    }
+  }
+}
