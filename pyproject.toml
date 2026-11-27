@@ -1,0 +1,18 @@
+[project]
+name = "runbook-bot"
+version = "0.2.0"
+description = "Find the right runbook section for an alert, from the terminal or Slack"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+runbook-bot = "runbook_bot.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
